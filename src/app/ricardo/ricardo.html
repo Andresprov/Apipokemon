@@ -1,0 +1,10 @@
+<label for="">tarea</label>
+<input type="text" [(ngModel)]="tarea">
+
+<button (click)="add()">Agregar</button>
+
+<ul>
+  <li *ngFor="let item of lista">
+    {{ item }}
+  </li>
+</ul>
